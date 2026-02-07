@@ -1,0 +1,232 @@
+[
+  {
+    "id": 1,
+    "title": "Test Task",
+    "description": "Test Description",
+    "completed": false,
+    "priority": "High",
+    "category": "Work",
+    "due_date": "2026-02-04T17:36:30.428732",
+    "recurring": "None"
+  },
+  {
+    "id": 2,
+    "title": "Minimal Task",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 3,
+    "title": "Test Task",
+    "description": "Test Description",
+    "completed": false,
+    "priority": "High",
+    "category": "Work",
+    "due_date": "2026-02-04T17:42:51.758509",
+    "recurring": "None"
+  },
+  {
+    "id": 4,
+    "title": "Minimal Task",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 5,
+    "title": "Task 1",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 6,
+    "title": "Task 2",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 7,
+    "title": "Task 3",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 8,
+    "title": "Task 1",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 9,
+    "title": "Task 2",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 10,
+    "title": "Task 3",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 11,
+    "title": "Buy groceries",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 12,
+    "title": "Walk the dog",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 13,
+    "title": "Buy milk",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 14,
+    "title": "Clean house",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 15,
+    "title": "High Priority Task",
+    "description": "",
+    "completed": false,
+    "priority": "High",
+    "category": "Work",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 16,
+    "title": "Low Priority Task",
+    "description": "",
+    "completed": true,
+    "priority": "Low",
+    "category": "Personal",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 17,
+    "title": "Medium Priority Task",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "Work",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 18,
+    "title": "Another Completed Task",
+    "description": "",
+    "completed": false,
+    "priority": "High",
+    "category": "Personal",
+    "due_date": null,
+    "recurring": "None"
+  },
+  {
+    "id": 19,
+    "title": "Task C",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": "2023-12-31T00:00:00",
+    "recurring": "None"
+  },
+  {
+    "id": 20,
+    "title": "Task A",
+    "description": "",
+    "completed": false,
+    "priority": "High",
+    "category": "",
+    "due_date": "2023-01-01T00:00:00",
+    "recurring": "None"
+  },
+  {
+    "id": 21,
+    "title": "Task B",
+    "description": "",
+    "completed": false,
+    "priority": "Low",
+    "category": "",
+    "due_date": "2023-06-15T00:00:00",
+    "recurring": "None"
+  },
+  {
+    "id": 22,
+    "title": "Daily Task",
+    "description": "",
+    "completed": true,
+    "priority": "Medium",
+    "category": "",
+    "due_date": "2023-12-25T00:00:00",
+    "recurring": "Daily"
+  },
+  {
+    "id": 23,
+    "title": "Daily Task",
+    "description": "",
+    "completed": false,
+    "priority": "Medium",
+    "category": "",
+    "due_date": "2023-12-26T00:00:00",
+    "recurring": "Daily"
+  }
+]
